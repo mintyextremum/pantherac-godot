@@ -1,0 +1,13 @@
+{
+  "title": "My Game",
+  "game": "mygame.exe",
+  "args": [],
+  "server_url": "https://CHANGE-ME.example.com",
+  "client_key": "pc_CHANGE_ME",
+  "server_key": "CHANGE_ME",
+  "banner": "launcher-banner.jpg",
+  "offline": "allow",
+  "on_kick": "notify",
+  "protect_process": true,
+  "help_url": "https://pantherac.pages.dev/en/codes"
+}
